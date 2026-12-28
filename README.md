@@ -8,6 +8,7 @@ B.Tech Computer Science graduate (2026) from Kolhapur, Maharashtra, with 6 month
 - **[DocuMind AI](https://github.com/mayurgurav0103-creator/documind-ai-rag)** — RAG document chatbot: upload PDF, ask questions, answers with sources. Python, LangChain, FAISS, Streamlit.
 - **[AgentMind AI](https://github.com/mayurgurav0103-creator/agentmind-ai)** — LangGraph AI agent: plans, uses tools, reviews, answers. Python, LangGraph, LangChain, Streamlit.
 - **[SQLMind AI](https://github.com/mayurgurav0103-creator/sqlmind-ai)** — English to SQL: ask questions, get safe SQL and results. Python, LangChain, SQL, Streamlit.
+- **[VisionMind AI](https://github.com/mayurgurav0103-creator/visionmind-ai)** — Image caption generator: upload image, AI describes it. Python, Streamlit, HuggingFace.
 - **AI Chatbot** — LLM chatbot with prompt engineering and contextual memory.
 
 ## 🛠️ Skills
